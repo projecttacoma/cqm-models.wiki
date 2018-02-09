@@ -6,7 +6,7 @@
 || `Address` | `(core.js.coffee) Address` |
 | `AllergyIntolerance` | `Allergy` | `Allergy` |
 | `AssessmentPerformed`, `AssessmentRecommended` | `Assessment` | `Assessment` |
-| `PatientCareExperience` | `CareExperience` | `CareExperience` |
+| `PatientCareExperience`, `ProviderCareExperience` | `CareExperience` | `CareExperience` |
 | `CareGoal` | `CareGoal` | `CareGoal` |
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
 | `ResultComponent` | `CodedResultValue` | `Result` |
