@@ -31,7 +31,7 @@
 || `Person` | `(core.js.coffee) Person` |
 || `Personable` | something |
 || `PhysicalQuantityResultValue` | `(core.js.coffee) PhysicalQuantity` |
-| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed`, `InterventionRecommended`, `InterventionOrder`, `InterventionPerformed`, `PhysicalExamPerformed`, `PhysicalExamOrder`, `PhysicalExamRecommended`, `DiagnosticStudyOrder` | `Procedure` | `Procedure` |
+| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed`, `DiagnosticStudyRecommended` `InterventionRecommended`, `InterventionOrder`, `InterventionPerformed`, `PhysicalExamPerformed`, `PhysicalExamOrder`, `PhysicalExamRecommended`, `DiagnosticStudyOrder` | `Procedure` | `Procedure` |
 || `ProviderPerformance` | something |
 || `ProviderPreference` | `(core.js.coffee) CodedEntryList` |
 || `Provider` | `Provider` |
