@@ -14,7 +14,7 @@
 | `Diagnosis` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
-| `Symptom` | `Entry` | something |
+| `Symptom`, `DiagnosticStudyOrder`, `LaboratoryTestOrder` | `Entry` | something |
 | `FacilityLocation` | `Facility` | `(core.js.coffee) Facility` |
 | `FamilyHistory` | `FamilyHistory` | `FamilyHistory` |
 || `FulfillmentHistory` | `(medication.js.coffee) Fulfillment` |
@@ -31,7 +31,7 @@
 || `Person` | `(core.js.coffee) Person` |
 || `Personable` | something |
 || `PhysicalQuantityResultValue` | `(core.js.coffee) PhysicalQuantity` |
-| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended` | `Procedure` | `Procedure` |
+| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed` | `Procedure` | `Procedure` |
 || `ProviderPerformance` | something |
 || `ProviderPreference` | `(core.js.coffee) CodedEntryList` |
 || `Provider` | `Provider` |
