@@ -21,7 +21,7 @@
 || `FunctionalStatus` | `FunctionalStatus` |
 || `Guarantor` | `Provider` |
 | `ImmunizationAdministered`, `ImmunizationOrder` | `Immunization` | `Immunization` |
-| `PatientCharacteristicPayer` | `InsuranceProvider` | `(core.js.coffee) CodedValue` |
+| `PatientCharacteristicPayer`, `Participation` | `InsuranceProvider` | `(core.js.coffee) CodedValue` |
 | `LaboratoryTestOrder`, `LaboratoryTestPerformed`, `LaboratoryTestRecommended` | `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
 | `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder`, `SubstanceAdministered`, `SubstanceOrder`, `SubstanceRecommended` | `Medication` | `Medication` |
