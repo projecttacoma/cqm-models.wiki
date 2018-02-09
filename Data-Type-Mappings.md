@@ -6,7 +6,7 @@
 || `Address` | `(core.js.coffee) Address` |
 | `AllergyIntolerance` | `Allergy` | `Allergy` |
 | `AssessmentPerformed`, `AssessmentRecommended` | `Assessment` | `Assessment` |
-|| `CareExperience` | `CareExperience` |
+| `PatientCareExperience` | `CareExperience` | `CareExperience` |
 | `CareGoal` | `CareGoal` | `CareGoal` |
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
 || `CodedResultValue` | `Result` |
@@ -35,7 +35,7 @@
 || `ProviderPerformance` | something |
 || `ProviderPreference` | `(core.js.coffee) CodedEntryList` |
 || `Provider` | `Provider` |
-|| `Record` | something |
+| `Patient` | `Record` | something |
 || `Reference` | `Exists in HQMF2js patient_api_extension.js.coffee` |
 || `ResultValue` | `Result` |
 || `Support` | (patient.js.coffee) Supports` |
