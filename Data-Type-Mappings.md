@@ -24,7 +24,7 @@
 || `InsuranceProvider` | `(core.js.coffee) CodedValue` |
 || `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
-|| `Medication` | `Medication` |
+| `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder` | `Medication` | `Medication` |
 || `OrderInformation` | `(medication.js.coffee) OrderInformation` |
 || `Organization` | `(core.js.coffee) Organization` |
 || `PatientPreference` | `(core.js.coffee) CodedEntryList` |
