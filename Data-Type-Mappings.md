@@ -9,7 +9,7 @@
 | `PatientCareExperience` | `CareExperience` | `CareExperience` |
 | `CareGoal` | `CareGoal` | `CareGoal` |
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
-|| `CodedResultValue` | `Result` |
+| `ResultComponent` | `CodedResultValue` | `Result` |
 | `CommunicationFromPatientToProvider`, `CommunicationFromProviderToPatient`, `CommunicationFromProviderToProvider` | `Communication` | `Communication` |
 || `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
