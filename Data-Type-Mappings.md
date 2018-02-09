@@ -9,7 +9,7 @@
 | `PatientCareExperience` | `CareExperience` | `CareExperience` |
 | `CareGoal` | `CareGoal` | `CareGoal` |
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
-| `ResultComponent`, `LaboratoryTestPerformed` | `CodedResultValue` | `Result` |
+| `ResultComponent` | `CodedResultValue` | `Result` |
 | `CommunicationFromPatientToProvider`, `CommunicationFromProviderToPatient`, `CommunicationFromProviderToProvider` | `Communication` | `Communication` |
 | `Diagnosis`, `PatientCharacteristicClinicalTrialParticipant`, `PatientCharacteristicExpired` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
@@ -22,7 +22,7 @@
 || `Guarantor` | `Provider` |
 | `ImmunizationAdministered`, `ImmunizationOrder` | `Immunization` | `Immunization` |
 || `InsuranceProvider` | `(core.js.coffee) CodedValue` |
-| `LaboratoryTestOrder` | `LabResult` | `Result` |
+| `LaboratoryTestOrder`, `LaboratoryTestPerformed`, `LaboratoryTestRecommended` | `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
 | `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder`, `SubstanceAdministered`, `SubstanceOrder` | `Medication` | `Medication` |
 || `OrderInformation` | `(medication.js.coffee) OrderInformation` |
