@@ -11,7 +11,7 @@
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
 | `ResultComponent`, `LaboratoryTestPerformed` | `CodedResultValue` | `Result` |
 | `CommunicationFromPatientToProvider`, `CommunicationFromProviderToPatient`, `CommunicationFromProviderToProvider` | `Communication` | `Communication` |
-| `Diagnosis` | `Condition` | `Condition` |
+| `Diagnosis`, `PatientCharacteristicClinicalTrialParticipant`, `PatientCharacteristicExpired` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
 | `Symptom`, `DiagnosticStudyOrder`, `LaboratoryTestOrder` | `Entry` | something |
@@ -24,14 +24,14 @@
 || `InsuranceProvider` | `(core.js.coffee) CodedValue` |
 || `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
-| `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder` | `Medication` | `Medication` |
+| `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder`, `SubstanceAdministered`, `SubstanceOrder` | `Medication` | `Medication` |
 || `OrderInformation` | `(medication.js.coffee) OrderInformation` |
 || `Organization` | `(core.js.coffee) Organization` |
 || `PatientPreference` | `(core.js.coffee) CodedEntryList` |
 || `Person` | `(core.js.coffee) Person` |
 || `Personable` | something |
 || `PhysicalQuantityResultValue` | `(core.js.coffee) PhysicalQuantity` |
-| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed` | `Procedure` | `Procedure` |
+| `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed`, `InterventionOrder`, `InterventionPerformed`, `PhysicalExamPerformed` | `Procedure` | `Procedure` |
 || `ProviderPerformance` | something |
 || `ProviderPreference` | `(core.js.coffee) CodedEntryList` |
 || `Provider` | `Provider` |
