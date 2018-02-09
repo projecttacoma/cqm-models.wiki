@@ -14,14 +14,14 @@
 | `Diagnosis`, `PatientCharacteristicClinicalTrialParticipant`, `PatientCharacteristicExpired` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
-| `Symptom`, `PatientCharacteristicPayer` | `Entry` | something |
+| `Symptom` | `Entry` | something |
 | `FacilityLocation` | `Facility` | `(core.js.coffee) Facility` |
 | `FamilyHistory` | `FamilyHistory` | `FamilyHistory` |
 || `FulfillmentHistory` | `(medication.js.coffee) Fulfillment` |
 || `FunctionalStatus` | `FunctionalStatus` |
 || `Guarantor` | `Provider` |
 | `ImmunizationAdministered`, `ImmunizationOrder` | `Immunization` | `Immunization` |
-|| `InsuranceProvider` | `(core.js.coffee) CodedValue` |
+| `PatientCharacteristicPayer` | `InsuranceProvider` | `(core.js.coffee) CodedValue` |
 | `LaboratoryTestOrder`, `LaboratoryTestPerformed`, `LaboratoryTestRecommended` | `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
 | `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder`, `SubstanceAdministered`, `SubstanceOrder` | `Medication` | `Medication` |
