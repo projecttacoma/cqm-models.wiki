@@ -14,7 +14,7 @@
 || `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
-|| `Entry` | something |
+| `Symptom` | `Entry` | something |
 | `FacilityLocation` | `Facility` | `(core.js.coffee) Facility` |
 | `FamilyHistory` | `FamilyHistory` | `FamilyHistory` |
 || `FulfillmentHistory` | `(medication.js.coffee) Fulfillment` |
