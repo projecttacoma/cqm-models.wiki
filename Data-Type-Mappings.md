@@ -11,7 +11,7 @@
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
 | `ResultComponent` | `CodedResultValue` | `Result` |
 | `CommunicationFromPatientToProvider`, `CommunicationFromProviderToPatient`, `CommunicationFromProviderToProvider` | `Communication` | `Communication` |
-|| `Condition` | `Condition` |
+| `Diagnosis` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
 | `Symptom` | `Entry` | something |
