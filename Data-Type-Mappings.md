@@ -22,7 +22,7 @@
 || `Guarantor` | `Provider` |
 | `ImmunizationAdministered`, `ImmunizationOrder` | `Immunization` | `Immunization` |
 || `InsuranceProvider` | `(core.js.coffee) CodedValue` |
-|| `LabResult` | `Result` |
+| `LaboratoryTestOrder` | `LabResult` | `Result` |
 | `DeviceApplied`, `DeviceOrder`, `DeviceRecommended` | `MedicalEquipment` | `MedicalEquipment` |
 | `MedicationActive`, `MedicationAdministered`, `MedicationDischarge`, `MedicationDispensed`, `MedicationOrder`, `SubstanceAdministered`, `SubstanceOrder` | `Medication` | `Medication` |
 || `OrderInformation` | `(medication.js.coffee) OrderInformation` |
