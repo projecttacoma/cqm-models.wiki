@@ -14,7 +14,7 @@
 | `Diagnosis`, `PatientCharacteristicClinicalTrialParticipant`, `PatientCharacteristicExpired` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
 | `EncounterOrder`, `EncounterPerformed`, `EncounterRecommended` | `Encounter` | `Encounter` |
-| `Symptom`, `LaboratoryTestOrder`, `PatientCharacteristicPayer` | `Entry` | something |
+| `Symptom`, `PatientCharacteristicPayer` | `Entry` | something |
 | `FacilityLocation` | `Facility` | `(core.js.coffee) Facility` |
 | `FamilyHistory` | `FamilyHistory` | `FamilyHistory` |
 || `FulfillmentHistory` | `(medication.js.coffee) Fulfillment` |
