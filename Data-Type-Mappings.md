@@ -2,7 +2,7 @@
 
 |**QDM**| **HDS** | **Patient API** |
 | --- | --- | --- |
-| Adverse Event |||
+| `AdverseEvent` |||
 || `Address` | `(core.js.coffee) Address` |
 | `AllergyIntolerance` | `Allergy` | `Allergy` |
 | `AssessmentPerformed`, `AssessmentRecommended` | `Assessment` | `Assessment` |
