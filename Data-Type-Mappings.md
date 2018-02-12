@@ -10,6 +10,7 @@
 | `CareGoal` | `CareGoal` | `CareGoal` |
 | `Id` | `CDAIdentifier` | `(provider.js.coffee) providerID` |
 | `ResultComponent` | `CodedResultValue` | `Result` |
+| `Component` | something | something|
 | `CommunicationFromPatientToProvider`, `CommunicationFromProviderToPatient`, `CommunicationFromProviderToProvider` | `Communication` | `Communication` |
 | `Diagnosis`, `PatientCharacteristicClinicalTrialParticipant`, `PatientCharacteristicExpired` | `Condition` | `Condition` |
 || `EncounterPrincipalDiagnosis` | `Encounter` |
