@@ -34,7 +34,7 @@
 | `ProcedureOrder`, `ProcedurePerformed`, `ProcedureRecommended`, `DiagnosticStudyPerformed`, `DiagnosticStudyRecommended` `InterventionRecommended`, `InterventionOrder`, `InterventionPerformed`, `PhysicalExamPerformed`, `PhysicalExamOrder`, `PhysicalExamRecommended`, `DiagnosticStudyOrder` | `Procedure` | `Procedure` |
 || `ProviderPerformance` | something |
 || `ProviderPreference` | `(core.js.coffee) CodedEntryList` |
-|| `Provider` | `Provider` |
+| `ProviderCharacteristic` | `Provider` | `Provider` |
 | `Patient`, `PatientCharacteristic`, `PatientCharacteristicBirthdate`, `PatientCharacteristicEthnicity`, `PatientCharacteristicRace`, `PatientCharacteristicSex` | `Record` | something |
 || `Reference` | `Exists in HQMF2js patient_api_extension.js.coffee` |
 || `ResultValue` | `Result` |
